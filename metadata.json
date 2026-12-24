@@ -1,0 +1,6 @@
+{
+  "name": "NueYabes",
+  "description": "A scroll-driven 3D procedural flower experience in three movements: Rosa, Lotus, and Nova.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
